@@ -1,0 +1,257 @@
+[
+  {
+    "image_path": "images/black_rust/000493.png",
+    "category": "black_rust",
+    "caption": "A wheat stem has clustered brownish-red spots and streaks, with some leaf withering around, and surrounding green leaves with yellowish spots, indicating localized damage on the stem"
+  },
+  {
+    "image_path": "images/black_rust/009004.png",
+    "category": "black_rust",
+    "caption": "In a wheat field, green stems and leaves have brownish-orange spots and patches, some leaves show yellowish discoloration, and the spots are scattered on the stems and leaves"
+  },
+  {
+    "image_path": "images/black_rust/000024.jpg",
+    "category": "black_rust",
+    "caption": "A stem, held by a hand, has small brownish-rust-colored spots distributed along it, with surrounding green leaves and a field-like background of green plants"
+  },
+  {
+    "image_path": "images/black_rust/010419.png",
+    "category": "black_rust",
+    "caption": "Green wheat stems have irregular brownish-orange patches, some with a more concentrated distribution, and surrounding leaves show yellowing and brownish edges, with the patches distributed along the stem surface"
+  },
+  {
+    "image_path": "images/black_rust/000490.png",
+    "category": "black_rust",
+    "caption": "A wheat stem has dense, orange-brown spots and streaks, covering a large part of the stem's surface, with surrounding green leaves showing minor discoloration"
+  },
+  {
+    "image_path": "images/black_rust/000749.png",
+    "category": "black_rust",
+    "caption": "A stem held in a hand has brownish patches and small white spots, the surrounding leaves have yellowish-green with brownish spots, the stem is green with brownish discoloration, and the hand holding it shows the stem's surface with visible damage and spots"
+  },
+  {
+    "image_path": "images/brown_rust/001696.png",
+    "category": "brown_rust",
+    "caption": "Multiple green leaves with yellowish-brown areas and small orange-brown spots, some leaves show partial yellowing and spot distribution, with stems and soil in the background"
+  },
+  {
+    "image_path": "images/brown_rust/009201.png",
+    "category": "brown_rust",
+    "caption": "The leaf has a large brownish-orange rust-like patch with many small brown spots, and some white-like small structures are scattered on the patch, with the surrounding leaf tissue showing green and yellowish-green colors"
+  },
+  {
+    "image_path": "images/brown_rust/002380.png",
+    "category": "brown_rust",
+    "caption": "Green leaves with small, orange-brown spots scattered across the surface, some leaves showing yellowing at the edges, with wheat ears visible, and the plants growing in a soil environment, indicating active growth and symptoms"
+  },
+  {
+    "image_path": "images/brown_rust/010651.png",
+    "category": "brown_rust",
+    "caption": "The leaf has a large-area orange-brown spot area, with a relatively dense distribution of spots. The surrounding wheat ears are green, and the leaf is relatively flat"
+  },
+  {
+    "image_path": "images/brown_rust/001768.png",
+    "category": "brown_rust",
+    "caption": "A leaf has a large brownish-orange patch, with a rough texture, covering a significant portion of the leaf, and the patch appears to be concentrated on the central area of the leaf, with the surrounding leaf tissue showing some discoloration"
+  },
+  {
+    "image_path": "images/brown_rust/002381.jpg",
+    "category": "brown_rust",
+    "caption": "A leaf with a greenish base has dense, small brown spots covering most of its surface, creating a textured appearance, with green stems surrounding it, and the leaf appears somewhat dry"
+  },
+  {
+    "image_path": "images/healthy/002966.jpg",
+    "category": "healthy",
+    "caption": "Wheat ears are green with long, green awns; surrounding leaves are green, and the field shows a dense, lush green growth of wheat plants"
+  },
+  {
+    "image_path": "images/healthy/010889.jpg",
+    "category": "healthy",
+    "caption": "Green wheat spikes with long awns are displayed in a field; the spikes are well-formed, the awns are straight, and the surrounding wheat plants are lush and green, with no abnormal spots or shapes"
+  },
+  {
+    "image_path": "images/healthy/010842.png",
+    "category": "healthy",
+    "caption": "The wheat leaf is green with a smooth surface, showing no spots, discoloration, or abnormal morphology; the surrounding area has normal soil and plant residues, with other leaves and stems also appearing healthy and green"
+  },
+  {
+    "image_path": "images/healthy/003256.jpg",
+    "category": "healthy",
+    "caption": "The wheat field is full of green plants, with green stems, leaves and ears. The leaves are long and narrow, and the ears are full, showing a healthy and vigorous growth state"
+  },
+  {
+    "image_path": "images/healthy/002797.png",
+    "category": "healthy",
+    "caption": "The wheat leaves are green with some slight yellowing at the edges, and there are no visible spots, stripes, or patches, and the leaves show no signs of atrophy, dryness, or thinning, with the surrounding area having dry vegetation and soil"
+  },
+  {
+    "image_path": "images/healthy/010780.png",
+    "category": "healthy",
+    "caption": "The wheat leaves are green, with a natural curvature. The leaf surface is smooth without abnormal spots, discoloration, or deformation, and the surrounding soil looks normal"
+  },
+  {
+    "image_path": "images/leaf_blight/003979.png",
+    "category": "leaf_blight",
+    "caption": "A hand holds a wheat leaf with a brownish-yellow lesion in the middle, the lesion is curved, and the surrounding leaf tissue is green, with the background being a green wheat field with many wheat ears"
+  },
+  {
+    "image_path": "images/leaf_blight/003644.png",
+    "category": "leaf_blight",
+    "caption": "Among green wheat leaves, a leaf has a large-area brownish-yellow irregular patch, with the patch showing a gradient color from yellow to brown, and the surrounding leaves also having similar small-area discolored patches"
+  },
+  {
+    "image_path": "images/leaf_blight/003272.jpeg",
+    "category": "leaf_blight",
+    "caption": "The leaf has yellowish-brownish patches with irregular edges, distributed on the leaf surface. The texture of the affected areas looks dry, and the surrounding leaf tissue is green with some yellowish parts, with the affected area being relatively large on the leaf"
+  },
+  {
+    "image_path": "images/leaf_blight/003421.png",
+    "category": "leaf_blight",
+    "caption": "Leaves have brown circular spot-like textures, with the spots distributed on the middle part of the leaf, the spot edges are relatively clear, and the surrounding leaf tissues are still green, showing a local damaged state"
+  },
+  {
+    "image_path": "images/leaf_blight/003678.png",
+    "category": "leaf_blight",
+    "caption": "In the wheat field, a leaf has irregular yellowish-brown patches with a green background, and the surrounding wheat ears are green, showing the disease-related color and texture changes on the leaf"
+  },
+  {
+    "image_path": "images/mildew/004792.png",
+    "category": "mildew",
+    "caption": "Green leaves have white powdery spots, some leaves show yellowing and dry-up at the edges, and the leaves are intertwined, with a background of brownish soil with small white particles"
+  },
+  {
+    "image_path": "images/mildew/009748.jpg",
+    "category": "mildew",
+    "caption": "The green leaf has large, white-like patches on its surface, which are relatively prominent and distributed on the leaf, with a background of brown soil and other vegetation, and the leaf shows no severe deformation but has obvious large-area patch-like damage"
+  },
+  {
+    "image_path": "images/mildew/004401.jpg",
+    "category": "mildew",
+    "caption": "The wheat ear and surrounding green leaves have white, powdery-like substances, with some leaves showing yellowing and drying at the edges, and the ear also has a layer of white covering on its surface"
+  },
+  {
+    "image_path": "images/mildew/011180.png",
+    "category": "mildew",
+    "caption": "A green leaf, held by a finger, has small white spots with light brown centers, scattered across its surface, with surrounding leaves showing similar spots and some yellowing at the tips, against a brown soil background with small green plants"
+  },
+  {
+    "image_path": "images/mildew/004278.png",
+    "category": "mildew",
+    "caption": "The green wheat leaf, with a slightly curved shape, has small, light-colored spots scattered on it, and the leaf is attached to the wheat stem, with the surrounding soil showing a dry and cracked state"
+  },
+  {
+    "image_path": "images/mildew/004701.jpg",
+    "category": "mildew",
+    "caption": "Leaves are green with white, powdery or patchy areas, some leaves have yellowish edges, and the plant is growing in a field-like setting with a mix of green foliage, indicating a state of partial discoloration and possible disease presence"
+  },
+  {
+    "image_path": "images/mildew/011029.jpg",
+    "category": "mildew",
+    "caption": "A green wheat leaf has light-colored, small spots, the spots are evenly distributed on the leaf surface, and the surrounding leaves are green with some yellowing parts"
+  },
+  {
+    "image_path": "images/scab/006845.png",
+    "category": "scab",
+    "caption": "A wheat ear in the field has a segment of spikelets with a light brown color and a dry-looking texture, while the surrounding ears are green with normal-looking spikelets, presenting a local abnormal appearance on this ear"
+  },
+  {
+    "image_path": "images/scab/005910.png",
+    "category": "scab",
+    "caption": "In a field of green wheat ears, one ear has a light brownish discoloration on its glumes, with the affected area showing a different texture, standing out against the surrounding healthy green ears"
+  },
+  {
+    "image_path": "images/scab/006202.jpeg",
+    "category": "scab",
+    "caption": "Two wheat ears have a large-area light brown discoloration, with the spikelets showing a dry and shrunken state, and the texture of the affected parts is relatively rough, while the surrounding green parts are relatively plump"
+  },
+  {
+    "image_path": "images/scab/006285.jpg",
+    "category": "scab",
+    "caption": "Multiple wheat ears display light brown discoloration, with the affected regions appearing dry and slightly shriveled, contrasting with the surrounding green, healthy ears, creating a noticeable pattern of diseased and healthy tissues within the wheat field"
+  },
+  {
+    "image_path": "images/scab/006029.png",
+    "category": "scab",
+    "caption": "Two wheat ears have light brown, shrunken parts, with the brown areas being small and local on each ear, while the surrounding ears and leaves are green"
+  },
+  {
+    "image_path": "images/scab/006306.png",
+    "category": "scab",
+    "caption": "A wheat ear shows a small, light brown, dry patch, with the affected area appearing shriveled, contrasting with the surrounding green, plump ears, creating a noticeable difference in color and texture within the wheat field"
+  },
+  {
+    "image_path": "images/smut/007105.png",
+    "category": "smut",
+    "caption": "In a green wheat field, several ears show dark brown to black, textured patches or growths, some with thread-like structures, while surrounding ears remain green and healthy-looking"
+  },
+  {
+    "image_path": "images/smut/007405.png",
+    "category": "smut",
+    "caption": "In a green wheat field, several wheat ears have dark brown to black, dense, and clustered fungal-like structures with fine filaments, contrasting with the surrounding green leaves and healthy ears"
+  },
+  {
+    "image_path": "images/smut/007382.png",
+    "category": "smut",
+    "caption": "A wheat ear has brown, clustered, irregular structures with fine, white, thread-like appendages, set against a background of green wheat leaves, and the ear appears to be affected by some abnormal growth or disease"
+  },
+  {
+    "image_path": "images/smut/010109.png",
+    "category": "smut",
+    "caption": "Three wheat ears are dark brown or black, with a dense and clustered appearance, standing out against the green background of the surrounding wheat plants"
+  },
+  {
+    "image_path": "images/smut/007150.png",
+    "category": "smut",
+    "caption": "In a field of golden-yellow wheat, there is a wheat ear with a dark gray-black, rough-textured area, and the surrounding wheat ears are normal in color and shape"
+  },
+  {
+    "image_path": "images/smut/007562.png",
+    "category": "smut",
+    "caption": "A wheat plant has dark brown to black, clustered, and deformed structures at the top, with the surrounding green leaves and stems, showing a localized abnormal growth or lesion on the wheat head"
+  },
+  {
+    "image_path": "images/smut/007120.png",
+    "category": "smut",
+    "caption": "A wheat ear in a green field has a dark brown to black, textured, and shriveled appearance with fine, thread-like structures, contrasting with the surrounding green, healthy ears"
+  },
+  {
+    "image_path": "images/smut/007166.png",
+    "category": "smut",
+    "caption": "A wheat ear has a dark brown, rough-textured mass with fine filaments, and the surrounding green leaves are broad and normal"
+  },
+  {
+    "image_path": "images/yellow_rust/008234.png",
+    "category": "yellow_rust",
+    "caption": "A green leaf held by two hands has a yellowish-orange patch in the middle, with a background of green grass and brown soil"
+  },
+  {
+    "image_path": "images/yellow_rust/008094.png",
+    "category": "yellow_rust",
+    "caption": "Among green leaves, one leaf has a long, narrow orange-yellow stripe-like patch along the midrib, with the surrounding leaf tissue showing a slight yellowish green discoloration, and the leaf margin remains green"
+  },
+  {
+    "image_path": "images/yellow_rust/011547.png",
+    "category": "yellow_rust",
+    "caption": "In a wheat field, some green leaves show yellowish-brown streaks and patches, with the wheat ears and stems also present, and the leaves exhibiting signs of discoloration and possible damage"
+  },
+  {
+    "image_path": "images/yellow_rust/008867.png",
+    "category": "yellow_rust",
+    "caption": "A wheat leaf has yellow and green stripes, with the diseased area mainly in the middle and edge of the leaf, and the leaf shows a slightly curled state, and the surrounding leaves are also partially diseased, and the background is a soil-covered ground with small stones"
+  },
+  {
+    "image_path": "images/yellow_rust/008075.png",
+    "category": "yellow_rust",
+    "caption": "The green leaf has a yellow-orange patch in the middle, with a relatively clear boundary, and the surrounding leaf tissue is still green, with some small yellow spots on other parts of the leaf"
+  },
+  {
+    "image_path": "images/yellow_rust/011787.png",
+    "category": "yellow_rust",
+    "caption": "A green leaf has irregular yellowish-brown spots and streaks, mainly distributed in the middle and lower parts, with some leaves showing slight withering at the edges, and the spots are scattered, with a background of soil and small stones"
+  },
+  {
+    "image_path": "images/yellow_rust/008865.png",
+    "category": "yellow_rust",
+    "caption": "Wheat leaves have yellowish-green and yellowish-brown spots, with some leaves showing dry and curled edges, and the diseased parts are scattered, and the leaves grow in a soil-covered environment with small stones"
+  }
+]
